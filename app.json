@@ -1,0 +1,10 @@
+{
+  "android": {
+    "package": "com.manoelmjr.vendasofflinenovo"
+  },
+  "extra": {
+    "eas": {
+      "projectId": "4c87a1fd-2349-4cd0-bc14-6e8e3432bf9f"
+    }
+  }
+}
